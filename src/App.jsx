@@ -11,6 +11,8 @@ import Assignment8App from '../assignment-8/Assignment8App';
 import Assignment9App from '../assignment-9/Assignment9App';
 import Assignment10App from '../assignment-10/Assignment10App';
 import Assignment11App from '../assignment-11/Assignment11App';
+import Assignment12App from '../assignment-12/Assignment12App';
+import Assignment13App from '../assignment-13/Assignment13App';
 import { Code2, ArrowRight, CheckCircle2, Sparkles, FolderCheck, Rocket } from 'lucide-react';
 
 function HomeHub() {
@@ -91,6 +93,20 @@ function HomeHub() {
       path: '/assignment-11',
       desc: 'Analytics dashboard with Revenue, Sales, Orders, Customers, Recent Orders, Line & Pie Charts, and multi-filters.',
       tags: ['Material UI', 'Recharts', 'Status Indicators', 'Date/Cat Filters']
+    },
+    {
+      num: 12,
+      title: 'E-Commerce App (Redux Toolkit)',
+      path: '/assignment-12/shop',
+      desc: 'Fake Store API e-commerce with configureStore, EntityAdapter, AsyncThunk, memoized cart totals, custom middleware, and protected checkout.',
+      tags: ['Redux Toolkit', 'EntityAdapter', 'AsyncThunk', 'Middleware']
+    },
+    {
+      num: 13,
+      title: 'Attendance System (Redux Toolkit)',
+      path: '/assignment-13',
+      desc: 'Multi-slice student attendance portal with duplicate prevention, P/A/L/PL/E marking, threshold alerts, Recharts, and CSV export.',
+      tags: ['Multiple Slices', 'Memoized Selectors', 'Threshold Alerts', 'CSV Export']
     }
   ];
 
@@ -98,11 +114,11 @@ function HomeHub() {
     <div>
       <div className="hub-hero">
         <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem', padding: '0.4rem 1rem', background: 'rgba(56,189,248,0.1)', border: '1px solid rgba(56,189,248,0.25)', borderRadius: '9999px', color: '#38bdf8', fontSize: '0.85rem', fontWeight: '700', marginBottom: '1rem' }}>
-          <Sparkles size={14} /> Full React Assignment Suite (1 to 11 Complete)
+          <Sparkles size={14} /> Full React &amp; Redux Toolkit Suite (1 to 13 Complete)
         </div>
         <h1 className="hub-title">React Lab Assignments Portal</h1>
         <p className="hub-subtitle">
-          Comprehensive suite of 11 interactive React projects built according to exact PDF requirements with modern styling, clean architecture, and full functionality.
+          Comprehensive suite of 13 interactive React &amp; Redux Toolkit projects built according to exact PDF requirements with modern styling, clean architecture, and full functionality.
         </p>
       </div>
 
@@ -171,7 +187,7 @@ export default function App() {
       <header className="master-header">
         <div className="master-header-inner">
           <Link to="/" className="master-logo">
-            <Code2 size={22} color="#38bdf8" /> React Lab (Assignments 1–11)
+            <Code2 size={22} color="#38bdf8" /> React Lab (Assignments 1–13)
           </Link>
 
           <nav>
@@ -236,6 +252,16 @@ export default function App() {
                   Assign 11
                 </NavLink>
               </li>
+              <li>
+                <NavLink to="/assignment-12/shop" className={({ isActive }) => `master-tab-item ${isActive || location.pathname.startsWith('/assignment-12') ? 'active' : ''}`}>
+                  Assign 12
+                </NavLink>
+              </li>
+              <li>
+                <NavLink to="/assignment-13" className={({ isActive }) => `master-tab-item ${isActive ? 'active' : ''}`}>
+                  Assign 13
+                </NavLink>
+              </li>
             </ul>
           </nav>
         </div>
@@ -254,6 +280,8 @@ export default function App() {
         <Route path="/assignment-9/*" element={<Assignment9App />} />
         <Route path="/assignment-10/*" element={<Assignment10App />} />
         <Route path="/assignment-11/*" element={<Assignment11App />} />
+        <Route path="/assignment-12/*" element={<Assignment12App basePath="/assignment-12" />} />
+        <Route path="/assignment-13/*" element={<Assignment13App />} />
       </Routes>
     </div>
   );
