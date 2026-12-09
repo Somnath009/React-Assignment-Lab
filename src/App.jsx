@@ -7,6 +7,10 @@ import Assignment4App from '../assignment-4/Assignment4App';
 import Assignment5App from '../assignment-5/Assignment5App';
 import Assignment6App from '../assignment-6/Assignment6App';
 import Assignment7App from '../assignment-7/Assignment7App';
+import Assignment8App from '../assignment-8/Assignment8App';
+import Assignment9App from '../assignment-9/Assignment9App';
+import Assignment10App from '../assignment-10/Assignment10App';
+import Assignment11App from '../assignment-11/Assignment11App';
 import { Code2, ArrowRight, CheckCircle2, Sparkles, FolderCheck, Rocket } from 'lucide-react';
 
 function HomeHub() {
@@ -59,6 +63,34 @@ function HomeHub() {
       path: '/assignment-7/login',
       desc: 'Login/logout authentication flow, JWT token simulation, remember me persistence, and password strength meter.',
       tags: ['LocalStorage', 'JWT Simulation', 'Password Strength', 'Protected Routes']
+    },
+    {
+      num: 8,
+      title: 'Expense Tracker SPA',
+      path: '/assignment-8',
+      desc: 'Track income & expenses with monthly summaries, category filters, Pie/Bar/Line Recharts, CSV export, and localStorage.',
+      tags: ['Controlled Forms', 'Recharts', 'CSV Export', 'localStorage']
+    },
+    {
+      num: 9,
+      title: 'Blog Application (CRUD)',
+      path: '/assignment-9',
+      desc: 'Create, view, edit, delete, and search blog posts with text, images & videos (1000-word limit) via Axios & JSON Server.',
+      tags: ['CRUD', 'Axios REST API', 'JSON Server', '1000-Word Limit']
+    },
+    {
+      num: 10,
+      title: 'Movie Search Application',
+      path: '/assignment-10',
+      desc: 'OMDb API movie search with 450ms debouncing, AbortController, caching, ratings, posters, pagination, and favorites.',
+      tags: ['OMDb API', 'Debouncing', 'Pagination', 'Favorites']
+    },
+    {
+      num: 11,
+      title: 'Order Management Dashboard',
+      path: '/assignment-11',
+      desc: 'Analytics dashboard with Revenue, Sales, Orders, Customers, Recent Orders, Line & Pie Charts, and multi-filters.',
+      tags: ['Material UI', 'Recharts', 'Status Indicators', 'Date/Cat Filters']
     }
   ];
 
@@ -66,11 +98,11 @@ function HomeHub() {
     <div>
       <div className="hub-hero">
         <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem', padding: '0.4rem 1rem', background: 'rgba(56,189,248,0.1)', border: '1px solid rgba(56,189,248,0.25)', borderRadius: '9999px', color: '#38bdf8', fontSize: '0.85rem', fontWeight: '700', marginBottom: '1rem' }}>
-          <Sparkles size={14} /> Full React Assignment Suite (1 to 7 Complete)
+          <Sparkles size={14} /> Full React Assignment Suite (1 to 11 Complete)
         </div>
         <h1 className="hub-title">React Lab Assignments Portal</h1>
         <p className="hub-subtitle">
-          Comprehensive suite of 7 interactive React projects built according to exact PDF requirements with modern styling, clean architecture, and full functionality.
+          Comprehensive suite of 11 interactive React projects built according to exact PDF requirements with modern styling, clean architecture, and full functionality.
         </p>
       </div>
 
@@ -139,7 +171,7 @@ export default function App() {
       <header className="master-header">
         <div className="master-header-inner">
           <Link to="/" className="master-logo">
-            <Code2 size={22} color="#38bdf8" /> React Lab (Assignments 1–7)
+            <Code2 size={22} color="#38bdf8" /> React Lab (Assignments 1–11)
           </Link>
 
           <nav>
@@ -184,6 +216,26 @@ export default function App() {
                   Assign 7
                 </NavLink>
               </li>
+              <li>
+                <NavLink to="/assignment-8" className={({ isActive }) => `master-tab-item ${isActive ? 'active' : ''}`}>
+                  Assign 8
+                </NavLink>
+              </li>
+              <li>
+                <NavLink to="/assignment-9" className={({ isActive }) => `master-tab-item ${isActive ? 'active' : ''}`}>
+                  Assign 9
+                </NavLink>
+              </li>
+              <li>
+                <NavLink to="/assignment-10" className={({ isActive }) => `master-tab-item ${isActive ? 'active' : ''}`}>
+                  Assign 10
+                </NavLink>
+              </li>
+              <li>
+                <NavLink to="/assignment-11" className={({ isActive }) => `master-tab-item ${isActive ? 'active' : ''}`}>
+                  Assign 11
+                </NavLink>
+              </li>
             </ul>
           </nav>
         </div>
@@ -198,6 +250,10 @@ export default function App() {
         <Route path="/assignment-5/*" element={<Assignment5App />} />
         <Route path="/assignment-6/*" element={<Assignment6App basePath="/assignment-6" />} />
         <Route path="/assignment-7/*" element={<Assignment7App basePath="/assignment-7" />} />
+        <Route path="/assignment-8/*" element={<Assignment8App />} />
+        <Route path="/assignment-9/*" element={<Assignment9App />} />
+        <Route path="/assignment-10/*" element={<Assignment10App />} />
+        <Route path="/assignment-11/*" element={<Assignment11App />} />
       </Routes>
     </div>
   );

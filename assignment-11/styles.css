@@ -1,0 +1,20 @@
+/* Assignment 11 External CSS - React Analytics Dashboard */
+
+.a11-container {
+  background-color: #080d1a;
+  color: #f8fafc;
+  min-height: 100vh;
+  padding-bottom: 4rem;
+}
+
+.a11-header {
+  background: linear-gradient(135deg, rgba(15, 23, 42, 0.96), rgba(30, 41, 59, 0.72));
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 2rem 0;
+}
+
+.a11-title {
+  background: linear-gradient(90deg, #f8fafc, #38bdf8, #818cf8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}

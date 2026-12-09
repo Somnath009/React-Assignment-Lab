@@ -1,0 +1,37 @@
+{
+  "blogs": [
+    {
+      "id": "blog-1",
+      "title": "Building Predictable React Apps with REST APIs & Axios",
+      "author": "Aarav Sharma",
+      "category": "React & Frontend",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1000&q=80",
+      "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+      "content": "Modern single-page applications rely heavily on clean communication with REST APIs. Using Axios in React makes request interception, timeout handling, and structured error reporting straightforward.\n\nWhen designing CRUD workflows, always keep loading states, optimistic or confirmed mutations, and clear empty-state messaging first-class citizens. Separating API logic into a dedicated service layer keeps your UI components declarative, easy to test, and resilient against backend changes.",
+      "createdAt": "2026-09-12T10:15:00.000Z",
+      "updatedAt": "2026-09-12T10:15:00.000Z"
+    },
+    {
+      "id": "blog-2",
+      "title": "Design Systems for Dark-Mode Dashboards",
+      "author": "Priya Nair",
+      "category": "UI/UX Design",
+      "imageUrl": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1000&q=80",
+      "videoUrl": "",
+      "content": "Crafting legible dark interfaces requires deliberate surface elevation and calibrated contrast rather than pure black backgrounds. Pair subtle translucent borders with high-contrast slate typography so cards feel layered without straining the reader's eyes.\n\nSemantic color tokens for status badges—emerald for success, amber for pending states, and rose for errors—ensure users can scan complex workflows in milliseconds.",
+      "createdAt": "2026-09-18T14:30:00.000Z",
+      "updatedAt": "2026-09-18T14:30:00.000Z"
+    },
+    {
+      "id": "blog-3",
+      "title": "Why 1000-Word Micro-Essays Win Technical Readers",
+      "author": "Rohan Verma",
+      "category": "Engineering Culture",
+      "imageUrl": "https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=1000&q=80",
+      "videoUrl": "https://www.youtube.com/watch?v=SqcY0GlETPk",
+      "content": "Concise technical writing respects the reader's time. Limiting articles to 1000 words forces authors to lead with the core problem, show a minimal reproducible example, and include rich media like diagrams or short walkthrough videos only where they clarify architecture.\n\nIn practice, pairing a crisp cover visual with a focused three-minute video clip communicates system behavior faster than ten paragraphs of prose.",
+      "createdAt": "2026-09-25T09:00:00.000Z",
+      "updatedAt": "2026-09-25T09:00:00.000Z"
+    }
+  ]
+}
